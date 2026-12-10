@@ -24,7 +24,7 @@ One ChatGPT skill bundle with three skills that work together, plus a hook libra
 
 ## Download V2.0
 
-**[Download Substack Article Facilitator V2.0](https://github.com/wwd247/chatgpt-substack-article-facilitator/releases/download/V2.0/chatgpt-substack-article-facilitator-V2.0.zip)**
+**[Download ChatGPT Substack Article Facilitator Version 2.0](https://github.com/wwd247/chatgpt-substack-article-facilitator/releases/download/V2.0/chatgpt-substack-article-facilitator-V2.0.zip)**
 
 Download the V2.0 release asset above. The ZIP is ready to upload to ChatGPT; do not unzip it first.
 
