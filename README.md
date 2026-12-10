@@ -1,4 +1,4 @@
-# Substack Article Facilitator
+# ChatGPT Substack Article Facilitator Version 2.0
 
 Write better Substack articles, faster, without handing your voice to AI. The Substack Article Facilitator guides you from first idea to finished piece, grades it until it's ready to publish, and can repurpose it for LinkedIn when you choose that option.
 
