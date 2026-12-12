@@ -1,4 +1,4 @@
-# ChatGPT Substack Article Facilitator Version 2.0
+# ChatGPT Substack Article Facilitator Version 3.1.0
 
 Write better Substack articles, faster, without handing your voice to AI. The Substack Article Facilitator guides you from first idea to finished piece, grades it until it's ready to publish, and can repurpose it for LinkedIn when you choose that option.
 
@@ -22,22 +22,22 @@ One ChatGPT skill bundle with three skills that work together, plus a hook libra
 
 **Profile updates:** At the end of each session, the coach asks whether you would like it to summarise and update your profile with things learned about you. It shows you the proposed changes first and only updates the profile if you approve.
 
-## Download V2.0
+## Download V3.1
 
-**[Download ChatGPT Substack Article Facilitator Version 2.0](https://github.com/wwd247/chatgpt-substack-article-facilitator/releases/download/V2.0/chatgpt-substack-article-facilitator-V2.0.zip)**
+**[Download ChatGPT Substack Article Facilitator Version 3.1.0](https://github.com/wwd247/chatgpt-substack-article-facilitator/releases/tag/V3.1)**
 
-Download the V2.0 release asset above. The ZIP is ready to upload to ChatGPT; do not unzip it first.
+Open the V3.1 release page above and download the plugin ZIP from Assets. The ZIP is ready to upload to ChatGPT; do not unzip it first.
 
 ## How to install in ChatGPT
 
-1. Download the **V2.0 ZIP** using the link above.
+1. Download the **V3.1 ZIP** using the link above.
 2. In ChatGPT, open **Plugins** in the sidebar.
 3. Open the **Skills** tab in the Plugin Directory.
 4. Select **Add**, then **Upload from your computer**.
-5. Choose the downloaded V2.0 ZIP and allow ChatGPT to scan it.
-6. Start a new chat and say: "Help me write an article". You can also invoke the skill by typing `@` and selecting **Article Coach**.
+5. Choose the downloaded V3.1 ZIP and allow ChatGPT to scan it.
+6. Start a new chat and select the **ChatGPT Substack Article Facilitator** if it is available in the plugin selector, then say: "Help me write an article". If it is not listed, check that the plugin is installed and enabled. Activation in Voice mode has not yet been verified.
 
-**Availability:** ChatGPT skill uploads are currently available to eligible Business, Enterprise, Healthcare and Edu users, subject to workspace settings and product availability. If you do not see the Skills tab or upload option, your account or workspace may not currently support skill uploads.
+**Availability:** Custom plugin and skill uploads depend on account eligibility, workspace settings and product availability. If you do not see the Skills tab or upload option, your account or workspace may not currently support skill uploads.
 
 The Substack Article Facilitator works on its own. You don't need any other plugin.
 
@@ -47,4 +47,4 @@ This skill set was heavily inspired by Sabrina Ramonov's Blotato skill set.
 
 ## Version
 
-**V2.0 (November 2026):** ChatGPT edition, with Article Coach, Article Writer, Article Grader, platform-aware Substack/LinkedIn workflow and a Hook Library of 50 hooks.
+**V3.1 (December 2026):** ChatGPT edition, with Article Coach, Article Writer, Article Grader, platform-aware Substack/LinkedIn workflow and a Hook Library of 50 hooks.
